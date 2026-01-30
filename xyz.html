@@ -8,3 +8,110 @@
     
 </body>
 </html>
+📝 PRACTICAL TEST (PHP)
+Subject: PHP Loops & Operators
+Time: 1 Hour
+Total Questions: 12
+________________________________________
+Q1 (FOR LOOP – PHP)
+Write a PHP program using a for loop to print numbers from 1 to 10.
+________________________________________
+Q2 (FOR LOOP + ARITHMETIC OPERATOR – PHP)
+Write a PHP program to print the table of 7 using a for loop.
+________________________________________
+Q3 (WHILE LOOP – PHP)
+Write a PHP program using a while loop to print even numbers from 1 to 20.
+________________________________________
+Q4 (DO WHILE LOOP – PHP)
+Write a PHP program using a do-while loop to print numbers from 10 to 1.
+________________________________________
+Q5 (NESTED LOOP – PHP)
+Using nested for loops in PHP, print the following pattern:
+*
+**
+***
+****
+*****
+________________________________________
+Q6 (NESTED LOOP – PHP)
+Using nested loops in PHP, print:
+1
+12
+123
+1234
+________________________________________
+Q7 (FOREACH LOOP – PHP)
+Create an array of 5 numbers and print all values using a foreach loop in PHP.
+________________________________________
+Q8 (ARITHMETIC OPERATORS – PHP)
+Write a PHP program that takes two numbers and performs
+addition, subtraction, multiplication, and division.
+________________________________________
+Q9 (RELATIONAL OPERATORS – PHP)
+Write a PHP program to check whether a number is
+greater than, less than, or equal to zero.
+________________________________________
+Q10 (LOGICAL OPERATORS – PHP)
+Write a PHP program to check if a person is eligible for voting
+(age ≥ 18 AND nationality = Pakistani).
+________________________________________
+Q11 (INCREMENT / DECREMENT – PHP)
+Write a PHP program to demonstrate pre-increment and post-increment operators.
+________________________________________
+Q12 (COMBINED LOOP + OPERATORS – PHP)
+Write a PHP program that prints numbers from 1 to 30:
+•	Print "Fizz" if divisible by 3
+•	Print "Buzz" if divisible by 5
+•	Print "FizzBuzz" if divisible by both
+________________________________________
+________________________________________
+✅ PHP PRACTICAL TEST – WITH SOLUTIONS
+________________________________________
+Q1 – FOR LOOP
+Print numbers from 1 to 10
+<?php for ($i = 1; $i <= 10; $i++) { echo $i . "<br>"; } ?> 
+________________________________________
+Q2 – FOR LOOP (Table of 7)
+<?php for ($i = 1; $i <= 10; $i++) { echo "7 x $i = " . (7 * $i) . "<br>"; } ?> 
+________________________________________
+Q3 – WHILE LOOP (Even numbers 1–20)
+<?php $i = 2; while ($i <= 20) { echo $i . "<br>"; $i += 2; } ?> 
+________________________________________
+Q4 – DO WHILE LOOP (10 to 1)
+<?php $i = 10; do { echo $i . "<br>"; $i--; } while ($i >= 1); ?> 
+________________________________________
+Q5 – NESTED LOOP (Star Pattern)
+*
+**
+***
+****
+*****
+<?php for ($i = 1; $i <= 5; $i++) { for ($j = 1; $j <= $i; $j++) { echo "*"; } echo "<br>"; } ?> 
+________________________________________
+Q6 – NESTED LOOP (Number Pattern)
+1
+12
+123
+1234
+<?php for ($i = 1; $i <= 4; $i++) { for ($j = 1; $j <= $i; $j++) { echo $j; } echo "<br>"; } ?> 
+________________________________________
+Q7 – FOREACH LOOP (Array print)
+<?php $numbers = [10, 20, 30, 40, 50]; foreach ($numbers as $num) { echo $num . "<br>"; } ?> 
+________________________________________
+Q8 – ARITHMETIC OPERATORS
+<?php $a = 20; $b = 10; echo "Addition: " . ($a + $b) . "<br>"; echo "Subtraction: " . ($a - $b) . "<br>"; echo "Multiplication: " . ($a * $b) . "<br>"; echo "Division: " . ($a / $b) . "<br>"; ?> 
+________________________________________
+Q9 – RELATIONAL OPERATORS
+<?php $num = -5; if ($num > 0) { echo "Positive number"; } elseif ($num < 0) { echo "Negative number"; } else { echo "Zero"; } ?> 
+________________________________________
+Q10 – LOGICAL OPERATORS
+<?php $age = 20; $nationality = "Pakistani"; if ($age >= 18 && $nationality == "Pakistani") { echo "Eligible for voting"; } else { echo "Not eligible for voting"; } ?> 
+________________________________________
+Q11 – INCREMENT / DECREMENT
+<?php $x = 10; echo "Post Increment: " . $x++ . "<br>"; echo "After Post Increment: " . $x . "<br>"; echo "Pre Increment: " . ++$x . "<br>"; echo "Pre Decrement: " . --$x . "<br>"; ?> 
+________________________________________
+Q12 – COMBINED (Loop + Operators)
+FizzBuzz (1–30)
+<?php for ($i = 1; $i <= 30; $i++) { if ($i % 3 == 0 && $i % 5 == 0) { echo "FizzBuzz<br>"; } elseif ($i % 3 == 0) { echo "Fizz<br>"; } elseif ($i % 5 == 0) { echo "Buzz<br>"; } else { echo $i . "<br>"; } } ?> 
+
+
